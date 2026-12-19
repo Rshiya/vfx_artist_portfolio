@@ -1,6 +1,16 @@
-# Arman Mehr — Particle Portfolio
+# VFX artist portfolio
 
-A bilingual, click-driven particle journey for a VFX freelancer. English is primary; Persian has its own RTL route. Arman Mehr is an explicitly labelled imaginary identity, editable in the admin.
+[Open the live demo](https://vfx-artist-portfolio.pages.dev/) · [Original repository](https://github.com/R3dPixelStudio/vfx_artist_portfolio)
+
+I built this bilingual portfolio for Arman Mehr, a fictional VFX artist. Open **Works** and hover over a collection to see the particles change shape. Switch to Persian to explore the right-to-left layout.
+
+[![The Works gallery with three collections around a particle ring](docs/works-portal-arrival.png)](https://vfx-artist-portfolio.pages.dev/)
+
+## Inside the effect
+
+- [Portal geometry](src/lib/portal-math.ts) generates 76,000 points at full quality and 28,000 in Eco mode.
+- [Particle scene](src/components/particle-scene.tsx) changes the React Three Fiber render loop as the scene animates, rests or becomes inactive.
+- [Image particles](src/components/image-particles.tsx) turn still artwork into an interactive field of points.
 
 ## Architecture
 
